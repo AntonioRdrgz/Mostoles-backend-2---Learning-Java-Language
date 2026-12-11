@@ -2,12 +2,17 @@
  */
 package com.example;
 
-import java.lang.classfile.Superclass;
 import java.util.Objects;
 
 public class Persona extends Object {
 	
 	/* Propiedades, variables miembros de la clase, campos de la clase y atributos de la clase, es todo LO MISMO. Es lo que caracteriza al futuro objeto que vamos a crear a partir de esta plantilla */
+	/*
+	 * Al modificador de acceso de los siguientes campos, variables miembros de la clase, propiedades o atributos es 
+	 * Privado del paquete, que quiere decir, que en el mismo paquete son accesibles, se pueden leer y modificar,
+	 * pero no en otro paquete.
+	 * A los efectos del mismo paquete es como si fueran publicas, las propiedades.
+	 * */
 
 	String nombre;
 	String primerApellido;

@@ -27,4 +27,21 @@ void main() {
 	IO.println("Nombre del objeto persona1: " + Persona1.nombre);
 	
 	Persona Persona2 = new Persona("Vivian", 1.65);
-}
+	Persona Persona3 = new Persona("Vivian", 1.65);
+	
+	if (Persona2 == Persona3)
+		IO.println("Las referencias apuntan a la misma zona de memoria");
+	else 
+		IO.println("Las referencias apuntan a zonas diferentes en la memoria");
+	/* Quiero imprimir en la consola las propiedades del objeto que se le ha asignado a la variable de referencia Persona3*/
+
+	IO.println("Imprimiendo persona3");
+	IO.println(Persona3.toString());
+	
+	/* Comparar Persona2 y persona3, es decir, el contenido para ver si son iguales*/
+	if (Persona2.equals(Persona3))
+		IO.println("El mismo contenido");
+	else 
+		IO.println("no tienen el mismo contenido");
+	}
+	

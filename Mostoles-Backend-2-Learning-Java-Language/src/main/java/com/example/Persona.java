@@ -3,6 +3,7 @@
 package com.example;
 
 import java.lang.classfile.Superclass;
+import java.util.Objects;
 
 public class Persona extends Object {
 	
@@ -44,4 +45,32 @@ public class Persona extends Object {
 		super();
 		// TODO Auto-generated constructor stub
 	}
+
+
+	@Override
+	public String toString() {
+		return "Persona [nombre=" + nombre + ", estatura=" + estatura + "]";
+	}
+
+
+	@Override
+	public int hashCode() {
+		return Objects.hash(Double.valueOf(estatura), nombre);
+	}
+
+
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Persona other = (Persona) obj;
+		return Double.doubleToLongBits(estatura) == Double.doubleToLongBits(other.estatura)
+				&& Objects.equals(nombre, other.nombre);
+	}
+	
+	
 }
